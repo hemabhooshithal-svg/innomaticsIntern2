@@ -1,0 +1,7 @@
+langchain
+langchain-core
+langchain-huggingface
+langchain-community
+langsmith
+python-dotenv
+huggingface_hub
